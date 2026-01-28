@@ -1,2 +1,2 @@
 # UnityProject
-用来存放个人制作的demo
+用来存放个人学习unity的过程
